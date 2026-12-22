@@ -1,5 +1,5 @@
 import BGStyle from '../css/backgroundimage.module.css'
-import { Box, Grid, IconButton, SvgIcon, useTheme } from '@suid/material'
+import { Box, Grid, IconButton, SvgIcon, useTheme } from '~/ui.tsx'
 import ShapeStyle from '../css/shape.module.css'
 import { useLayoutContext } from '../LayoutContext.ts'
 import { createMemo } from 'solid-js'
@@ -26,7 +26,7 @@ function About() {
         <Box
             sx={{
                 backgroundImage:
-                    'linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(' +
+                    'linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(' +
                     Background +
                     ')',
                 color: theme.palette.common.white,
@@ -83,9 +83,9 @@ function About() {
                     <Box sx={{ width: 'max-content', margin: 'auto', mb: 4 }}>
                         <EmojiText emoji={'🥖'} text={t('birthText')} />
                         <EmojiText emoji={'🏠'} text={t('residencyText')} />
-                        <EmojiText emoji={'📚'} text={t('studyText')} />
                         <EmojiText emoji={'💼'} text={t('workingText')} />
                         <EmojiText emoji={'🎓'} text={t('diplomaText')} />
+                        <EmojiText emoji={'📚'} text={t('studyText')} />
                         <EmojiText emoji={'🌎'} text={t('langText')} />
                         <EmojiText emoji={'🚗'} text={t('carText')} />
                     </Box>
@@ -111,10 +111,10 @@ function About() {
                     sx={{
                         width: '80vw',
                         mb: 4,
+                        margin: '0 auto',
                         textShadow:
                             '-1px -1px 0 #000,0 -1px 0 #000,1px -1px 0 #000,1px 0 0 #000,1px 1px 0 #000,0 1px 0 #000,-1px 1px 0 #000,-1px 0 0 #000;',
                     }}
-                    margin="auto"
                     alignItems="center"
                     justifyContent="center"
                     spacing={2}
