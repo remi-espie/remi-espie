@@ -14,28 +14,29 @@
         "@solid-primitives/i18n": "^2.2.1",
         "@solidjs/meta": "^0.29.8",
         "@solidjs/router": "^1.0.3",
-        "@solidjs/start": "^2.2.4",
+        "@solidjs/start": "^2.2.5",
         "nitro": "^3.0.260610-beta",
-        "solid-js": "^1.9.20",
+        "solid-js": "^1.9.21",
         "solid-markdown": "^2.1.1",
         "undici": "^8.14.1"
     },
     "devDependencies": {
         "@octokit/types": "^18.0.0",
-        "@types/node": "^26.6.11",
-        "@typescript-eslint/eslint-plugin": "^8.74.0",
-        "@typescript-eslint/parser": "^8.74.0",
+        "@types/node": "^26.6.12",
+        "@typescript-eslint/eslint-plugin": "^8.77.0",
+        "@typescript-eslint/parser": "^8.77.0",
         "eslint": "^9.39.5",
-        "eslint-config-prettier": "^10.1.9",
+        "eslint-config-prettier": "^10.2.0",
         "eslint-plugin-jsx-a11y": "^6.10.2",
         "eslint-plugin-solid": "^0.17.1",
-        "prettier": "^3.10.2",
+        "prettier": "^3.10.3",
         "typescript": "^5.9.3",
-        "vite": "^8.4.1",
+        "vite": "^8.4.5",
         "vite-plugin-eslint": "^1.8.1"
     },
     "overrides": {
         "esbuild": ">=0.25.1",
+        "parse5": "^8.1.1",
         "serialize-javascript": ">=7.0.3"
     },
     "engines": {
