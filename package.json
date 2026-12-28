@@ -12,7 +12,7 @@
     "dependencies": {
         "@kobalte/core": "^0.13.15",
         "@solid-primitives/i18n": "^2.2.1",
-        "@solidjs/meta": "^0.29.8",
+        "@solidjs/meta": "^2.0.0",
         "@solidjs/router": "^1.0.3",
         "@solidjs/start": "^2.2.6",
         "nitro": "^3.0.26122300",
